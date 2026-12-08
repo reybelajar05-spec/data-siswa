@@ -1,0 +1,22 @@
+{
+  "name": "data-siswa-rey",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reybelajar05-spec/data-siswa.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/reybelajar05-spec/data-siswa/issues"
+  },
+  "homepage": "https://github.com/reybelajar05-spec/data-siswa#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
